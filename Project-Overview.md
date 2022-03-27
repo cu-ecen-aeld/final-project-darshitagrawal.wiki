@@ -64,4 +64,4 @@ We request X additional repositories for application Y and Z.
 * [Harshwardhan Singh](hasi5967@colorado.edu) (Embedded Software Developer)
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Click [here](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/wiki/Project-Schedule) to refer the Project Schedule page.
