@@ -8,6 +8,9 @@ The purpose of the project is to demonstrate temperature monitoring of Busbar. T
 * Implement buildroot concepts learnt in ECEN 5713-Advanced Embedded Software Development on real target hardware.
 * Develop and configure driver for I2C and GPIO.
 
+## Block Diagram
+![Block-diagram-1](https://user-images.githubusercontent.com/89857796/160294570-7fdf5b49-01db-490d-91f5-488eeb4d1600.jpeg)
+
 # Target Build System
 Buildroot will be used as the build system for both the devices.
 
