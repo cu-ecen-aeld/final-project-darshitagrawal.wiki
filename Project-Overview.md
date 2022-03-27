@@ -5,6 +5,8 @@ Busbar is the system of electrical conductors in generating or receiving station
 The purpose of the project is to demonstrate temperature monitoring of Busbar. The project intents to utilize a contactless temperature sensor to measure the temperature of busbar. A humidity sensor is also included to measure the humidity around the busbar conductors for detecting the possibility of positive corona discharge. The goal is to establish a client-server based model with two raspberry pi boards, one working as a client and the other working as a server. The server is interfaced with both of these sensors and the collected data from these sensors is then communicated to the client through socket communication which will be used to indicate the temperature of the busbar and the possibility of corona discharge around the conductors.
 
 ### Motivation
+* Implement buildroot concepts learnt in ECEN 5713-Advanced Embedded Software Development on real target hardware.
+* Develop and configure driver for I2C and GPIO.
 
 # Target Build System
 Buildroot will be used as the build system for both the devices.
@@ -31,7 +33,7 @@ Two Raspberry Pi 3 B+ boards will be required. One will be sourced by Darshit an
 * GPIO configuration in buildroot.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+We do not intend to use any shared material from previous courses or semesters.
 
 # Source Code Organization
 TBD: Modify the content below:
