@@ -58,8 +58,8 @@ We request X additional repositories for application Y and Z.
     * Contactless temperature sensor integration.
 
 ## Team project members:
-[Darshit Agrawal](daag8293@colorado.edu)
-[Harshwardhan Singh](hasi5967@colorado.edu)
+* [Darshit Agrawal](daag8293@colorado.edu)
+* [Harshwardhan Singh](hasi5967@colorado.edu)
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
