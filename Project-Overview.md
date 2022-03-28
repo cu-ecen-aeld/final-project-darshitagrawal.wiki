@@ -39,13 +39,9 @@ Two Raspberry Pi 3 B+ boards will be required. One will be sourced by Darshit an
 We do not intend to use any shared material from previous courses or semesters.
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot Repository will be hosted at [TBD]
-
-Application code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Buildroot for the server will be hosted [here](https://github.com/cu-ecen-aeld/final-project-darshitagrawal.git)  
+Buildroot for the client will be hosted [here](https://github.com/cu-ecen-aeld/final-project-hwsingh27.git)  
+We request for additional repository for hosting our Application code.
 
 # Group Overview
 ### Team Project members
