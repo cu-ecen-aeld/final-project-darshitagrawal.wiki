@@ -14,5 +14,5 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Darshit              | [Buildroot Environment Setup for Server](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/1) |
-| Sprint 1     |   :heavy_plus_sign:      | Harshwardhan              | [Buildroot Environment Setup for Client](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/1) |
+| Sprint 1     | :heavy_check_mark:  | Darshit              | [Buildroot Environment Setup for Server](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/1) |
+| Sprint 1     |   :heavy_check_mark:      | Harshwardhan              | [Buildroot Environment Setup for Client](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/1) |
