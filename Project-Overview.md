@@ -24,6 +24,7 @@ Two Raspberry Pi 3 B+ boards will be required. One will be sourced by Darshit an
 # Open Source Projects Used
 * [WiringPi](https://github.com/WiringPi/WiringPi)
 * [Libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+* [Pigpio](http://abyz.me.uk/rpi/pigpio/cif.html)
 
 # Previously Discussed Content
 * Buildroot as per the discussion in Assignment-4.
