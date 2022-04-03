@@ -41,7 +41,7 @@ We do not intend to use any shared material from previous courses or semesters.
 # Source Code Organization
 Buildroot for the server will be hosted [here](https://github.com/cu-ecen-aeld/final-project-darshitagrawal.git)  
 Buildroot for the client will be hosted [here](https://github.com/cu-ecen-aeld/final-project-hwsingh27.git)  
-We request for additional repository for hosting our Application code.
+Application code will be hosted [here](https://github.com/cu-ecen-aeld/darshitagrawal_hwsingh27_shared.git)
 
 # Group Overview
 ### Team Project members
