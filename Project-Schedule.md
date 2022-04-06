@@ -16,5 +16,5 @@ Please use these status icons for the status column:
 | ---------------- | -------------      | ---------------- | ---------------- |
 | Sprint 1     | :heavy_check_mark:  | Darshit              | [Buildroot Environment Setup for Server and GPIO testing](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/1) |
 | Sprint 1     |   :heavy_check_mark:      | Harshwardhan              | [Buildroot Environment Setup for Client and sensors testing on Arduino](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/1) |
-| Sprint 2     |   :x:      | Darshit              | [Interfacing DHT11 humidity sensor on GPIO](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/2) |
-| Sprint 2     |   :x:      | Harshwardhan              | [Interfacing MLX90614 temperature sensor over I2C protocol ](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/2) |
+| Sprint 2     |   :heavy_plus_sign:      | Darshit              | [Interfacing DHT11 humidity sensor on GPIO](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/2) |
+| Sprint 2     |   :heavy_plus_sign:      | Harshwardhan              | [Interfacing MLX90614 temperature sensor over I2C protocol ](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/2) |
