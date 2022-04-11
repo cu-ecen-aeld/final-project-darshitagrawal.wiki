@@ -17,7 +17,7 @@ Buildroot will be used as the build system for both the devices.
 # Hardware Platform
 * Raspberry Pi 3 B+ board.  
 * MLX90614 temperature sensor.
-* DHT11 humidity sensor.
+* HTU21D humidity sensor.
 
 Two Raspberry Pi 3 B+ boards will be required. One will be sourced by Darshit and the other will be sourced by Harshwardhan.
 
@@ -50,7 +50,7 @@ Application code will be hosted [here](https://github.com/cu-ecen-aeld/darshitag
     * Buildroot implementation on server.
     * Server code development.
     * GPIO configuration in Buildroot.
-    * DHT11 humidity sensor integration.
+    * HTU21D humidity sensor integration.
     * IPC mechanism.
 
 * Harshwardhan Singh
