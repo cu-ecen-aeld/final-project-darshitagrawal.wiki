@@ -18,5 +18,5 @@ Please use these status icons for the status column:
 | Sprint 1     |   :heavy_check_mark:      | Harshwardhan              | [Buildroot Environment Setup for Client and sensors testing on Arduino](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/1) |
 | Sprint 2     |   :heavy_plus_sign:      | Darshit              | [Interfacing humidity sensor on GPIO](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/2) |
 | Sprint 2     |   :heavy_plus_sign:      | Harshwardhan              | [Interfacing temperature sensor over I2C protocol ](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/2) |
-| Sprint 3     |   :x:      | Darshit              | [Implementation of Message Queues](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/2) |
+| Sprint 3     |   :x:      | Darshit              | [Implementation of Message Queues](https://github.com/cu-ecen-aeld/final-project-darshitagrawal/issues/3) |
 | Sprint 3     |   :x:      | Harshwardhan              | [Integration of Temperature and Humidity Sensor code on the same I2C bus](https://github.com/cu-ecen-aeld/final-project-hwsingh27/issues/2) |
