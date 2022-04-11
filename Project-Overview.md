@@ -9,7 +9,8 @@ The purpose of the project is to demonstrate temperature monitoring of Busbar. T
 * Develop and configure driver for I2C and GPIO.
 
 ## Block Diagram
-![Blank diagram](https://user-images.githubusercontent.com/89857796/160313162-72ae0c76-e1c0-4ea4-aa91-fca051e8735d.jpeg)
+![Updated Block-Diagram](https://user-images.githubusercontent.com/89857796/162657017-60628f76-599b-4d1b-8acd-7509c0864af3.jpeg)
+
 
 # Target Build System
 Buildroot will be used as the build system for both the devices.
