@@ -23,8 +23,7 @@ Buildroot will be used as the build system for both the devices.
 Two Raspberry Pi 3 B+ boards will be required. One will be sourced by Darshit and the other will be sourced by Harshwardhan.
 
 # Open Source Projects Used
-* [WiringPi](https://github.com/WiringPi/WiringPi)
-* [Libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/)
+* [Buildroot](https://buildroot.org/downloads/manual/manual.html)
 * [Pigpio](http://abyz.me.uk/rpi/pigpio/cif.html)
 
 # Previously Discussed Content
