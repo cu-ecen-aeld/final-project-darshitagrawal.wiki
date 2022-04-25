@@ -3,7 +3,7 @@
 This page provide's an overview of Darshit Agrawal's contribution to the AESD Final Project - Busbar Monitoring System.
 
 # Video Outline
-See <TODO: insert link to video>
+See [video](https://drive.google.com/file/d/1BjqCl4mNnSRmQ7yWxA1Ea8qJZn_jWRcS/view?usp=sharing).
 
 The video demonstrates:
 * Interfacing of humidity sensor on I2C bus.
